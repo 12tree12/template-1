@@ -1,0 +1,432 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Work Sans", sans-serif;
+  margin: 0;
+  background-color: #0f0f0f;
+  color: #a3a3a3;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+html {
+  scroll-behavior: smooth;
+}
+:root {
+  --mainPadding: 80px 0px;
+  --main-color: #10cab7;
+  --secondary-color: #ffffff;
+  --alt-bg: #1a1a1a;
+}
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+/* --------------------- Header ------------------------ */
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+
+.header {
+  background-color: #0f0f0f;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #333;
+}
+.header .container {
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+}
+.header .logo {
+  height: 35px;
+}
+.header .links {
+  position: relative;
+}
+.header .links .icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  cursor: pointer;
+}
+.header .links .icon div {
+  background-color: var(--secondary-color);
+  margin-bottom: 5px;
+  width: 30px;
+  height: 3px;
+  transition: 0.3s;
+}
+.header .links:hover .icon div:nth-child(2) {
+  width: 15px;
+}
+.header .links ul {
+  display: none;
+  background-color: var(--alt-bg);
+  min-width: 200px;
+  position: absolute;
+  top: calc(100% + 15px);
+  right: 0;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #333;
+  border-radius: 5px;
+}
+.header .links ul::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  right: 5px;
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent transparent var(--alt-bg) transparent;
+}
+.header .links:hover ul {
+  display: block;
+}
+.header .links ul li {
+  list-style: none;
+  border-bottom: 1px solid #333;
+}
+.header .links ul li:last-child {
+  border-bottom: none;
+}
+.header .links ul li a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  display: block;
+  padding: 15px;
+  transition: 0.3s;
+}
+.header .links ul li a:hover {
+  padding-left: 25px;
+  color: var(--main-color);
+}
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+
+/* --------------------- Landing ------------------------ */
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+
+.landing {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  min-height: calc(100vh - 60px);
+  position: relative;
+}
+.landing::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+.landing .intro-text {
+  position: relative;
+  z-index: 10;
+  max-width: 500px;
+  text-align: center;
+  padding: 0 20px;
+}
+.landing .intro-text h1 {
+  font-size: 50px;
+  color: var(--main-color);
+  margin: 0 0 10px;
+}
+.landing .intro-text p {
+  font-size: 20px;
+  color: white;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+
+/* --------------------- Special Heading ------------------------ */
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+
+.special-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* margin-bottom: 70px; */
+}
+.special-heading {
+  text-align: center;
+  font-size: 45px;
+  margin-bottom: 70px;
+}
+.special-heading h1 {
+  color: #222;
+  font-size: 100px;
+  margin: 0;
+  font-weight: 800;
+}
+.special-container p {
+  font-size: 20px;
+  color: #a3a3a3;
+  position: relative;
+  top: -52px;
+  margin: 0;
+}
+@media (max-width: 767px) {
+  .special-heading h1 { font-size: 60px; }
+  .special-heading p { top: -35px; }
+}
+
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+/* --------------------- Features ------------------------ */
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+
+.features {
+  padding: var(--mainPadding);
+  background-color: var(--alt-bg);
+}
+.features .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  text-align: center;
+  gap: 30px;
+  padding: 0 20px;
+}
+.features .feat {
+  padding: 20px;
+}
+.features .feat i {
+  color: var(--main-color);
+  margin-bottom: 20px;
+}
+.features .feat h3 {
+  font-weight: 800;
+  color: var(--secondary-color);
+  margin: 0 0 15px;
+}
+.features .feat p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+/* --------------------- Services ------------------------ */
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+
+.services {
+  padding: var(--mainPadding);
+}
+.services-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  padding: 0 20px;
+}
+.services .srv {
+  display: flex;
+  margin-bottom: 30px;
+  transition: transform 0.3s;
+}
+.services .srv:hover {
+  transform: translateY(-5px);
+}
+.services .srv i {
+  color: var(--main-color);
+  flex-basis: 60px;
+}
+.services .srv .text {
+  flex: 1;
+}
+.services .srv .text h3 {
+  margin: 0 0 15px;
+  color: var(--secondary-color);
+}
+.services .srv .text p {
+  line-height: 1.6;
+  margin: 0;
+}
+.services .image img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+@media (max-width: 944px) {
+  .services .image { display: none; }
+}
+
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+/* --------------------- Portfolio ------------------------ */
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+
+.portfolio {
+  background-color: var(--alt-bg);
+  padding: var(--mainPadding);
+}
+.portfolio-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 0 20px;
+}
+.portfolio .card {
+  background-color: #0f0f0f;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #333;
+  transition: 0.3s;
+}
+.portfolio .card:hover {
+  transform: translateY(-10px);
+  border-color: var(--main-color);
+  box-shadow: 0 10px 20px rgba(16, 202, 183, 0.1);
+}
+.portfolio .card img {
+  max-width: 100%;
+  height: 250px;
+  width: 100%;
+  object-fit: cover;
+}
+.portfolio .card .info {
+  padding: 25px;
+}
+.portfolio .card h3 {
+  margin: 0 0 15px;
+  color: var(--secondary-color);
+}
+.portfolio .card p {
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+/* --------------------- About ------------------------ */
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+
+.about {
+  padding: var(--mainPadding);
+}
+.about-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 50px;
+  padding: 0 20px;
+  align-items: center;
+}
+.about .image img {
+  width: 100%;
+  border-radius: 8px;
+}
+.about .text p:first-child {
+  font-weight: bold;
+  line-height: 2;
+  margin: 0 0 20px;
+  color: var(--secondary-color);
+}
+.about .text hr {
+  width: 50%;
+  display: inline-block;
+  border: 1px solid var(--main-color);
+  margin: 0 0 20px;
+}
+.about .text p:last-child {
+  line-height: 2;
+  margin: 0;
+}
+
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+/* --------------------- Contact ------------------------ */
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+
+.contact {
+  padding: var(--mainPadding);
+  background-color: var(--alt-bg);
+}
+.contact .info {
+  text-align: center;
+  padding: 0 20px;
+}
+.contact .info .label {
+  font-size: 35px;
+  font-weight: 800;
+  color: var(--secondary-color);
+  letter-spacing: -1px;
+  margin: 0 0 15px;
+}
+.contact .info .link {
+  font-size: 35px;
+  font-weight: 800;
+  color: var(--main-color);
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 25px;
+  word-break: break-word;
+}
+.contact .info .social {
+  color: var(--secondary-color);
+  font-size: 18px;
+}
+.contact .info .social i {
+  margin-left: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact .info .social i:hover {
+  color: var(--main-color);
+}
+
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+/* --------------------- Footer ------------------------ */
+/* --------------------- ------------------------------- */
+/* --------------------- ------------------------------- */
+
+.footer {
+  background-color: #000000;
+  padding: 30px 10px;
+  text-align: center;@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Work Sans", sans-serif;
+  margin: 0;
+  background-color: #0f0f0f;
+  color: #a3a3a3;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+html {
+  scroll-behavior: smooth;
+}
+:root {
+  --mainPadding: 80px 0px;
+  --main-color: #10cab7;
+  --secondary-color: #ffffff;
+  --alt-bg: #1a1a1a;
+}
+}
